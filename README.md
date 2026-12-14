@@ -1,62 +1,71 @@
-# Kuber Sondhi — Software Developer Portfolio
+<div align="left">
 
-A clean, responsive portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**, faithfully implementing the Google Stitch desktop and mobile designs.
+# ⚡ Kuber Sondhi | Full-Stack Developer
 
-## 1. How to Run Locally
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&width=650&lines=Hey%2C+I'm+Kuber+Sondhi+%F0%9F%91%8B;Node.js+%7C+Full+Stack+Developer;Always+Learning.+Always+Building." alt="Typing SVG" />
+
+### Turning ideas into applications that solve real problems.
+
+<p>
+  <a href="https://kuber-portfolio.onrender.com/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-111827?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://github.com/kuber0007"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/learner-kuber"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+</p>
+
+</div>
+
+---
+<br>
+
+## 👋 About Me
+
+I'm a Computer Science graduate who enjoys building responsive, user-focused web applications. I work across the frontend and backend, keep learning new tools, and like turning real-world problems into practical products.
+
+**Currently:** Open to Software Developer and Full-Stack Developer opportunities.
+
+## 🧰 Tech I Work With
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,angular,nodejs,express,mongodb,mysql,git,github,postman,vite" alt="Tech stack" />
+</p>
+
+## 🚀 Selected Projects
+
+### [ProjectFlow](https://github.com/kuber0007/Project-Flow)
+A collaborative project management app with workspaces, task tracking, team invitations, JWT authentication, and role-based access.
+
+`React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
+
+### [Victory Zone](https://github.com/kuber0007/Victory-Zone)
+A tournament management platform that helps players discover and register for tournaments while organizers manage events.
+
+`Node.js` `Express` `AngularJS` `MySQL`
+
+## 🏆 Highlight
+
+**3rd Prize — BFCET Hack 1.0**
+
+Worked with a team to build the React.js frontend for a blockchain-based real estate platform.
+
+## 💻 Run Locally
 
 ```bash
-# Install dependencies
+git clone https://github.com/kuber0007/My-Portfolio.git
+cd My-Portfolio
 npm install
-
-# Start the development server
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview the production build locally
-npm run preview
 ```
 
-## 2. How to Edit Content (`src/data.js`)
+Create a production build with `npm run build`.
 
-All portfolio text, links, project entries, skills, achievement details, and contact information live in a single file: **`src/data.js`**.
+---
 
-Open `src/data.js` and edit `portfolioData`:
+<div align="center">
 
-- `site`: Brand name, logo path, and resume PDF link (`/assets/resume.pdf`).
-- `navLinks`: Section IDs and labels shown in the navbar and mobile drawer.
-- `hero`: Status badge, headline, subtitle, CTA buttons, social URLs, and portrait image.
-- `about`: Bio paragraph and the 3 highlight cards.
-- `projects`: `items` array (`ProjectFlow`, `Victory Zone`) and the `moreBanner` GitHub card.
-- `skills`: Four skill categories (`Languages`, `Frameworks & Libraries`, `Databases & Cloud`, `Concepts & Tools`).
-- `achievement`: Hackathon badge, title, stage photo, and summary paragraphs.
-- `contact` & `footer`: Email address, social cards, location, and footer text.
+### ✨ Explore my work
 
-## 3. Assets & Placeholders (`public/assets/`)
+**[kuber-portfolio.onrender.com](https://kuber-portfolio.onrender.com/)**
 
-Images are served from `public/assets/` (referenced in `src/data.js` as `/assets/...`):
+*Thanks for stopping by!*
 
-- **Project & portfolio assets:** `ks-logo.png`, `favicon.png`, `portrait.jpg`, `projectflow.png`, `victory-zone.jpg`, `about-bg.jpg`, `hackathon.jpg`
-- **Add / replace these placeholders:**
-  - `public/assets/resume.pdf` — Add your actual resume PDF so the **Resume** and **Download Resume** buttons work.
-  - `public/assets/og-image.png` *(optional)* — Replace with a custom 1200×630 Open Graph preview image for social link sharing.
-
-## 4. How to Deploy on Vercel
-
-### Option A: Via Vercel Dashboard (Recommended)
-1. Push this repository to GitHub (`github.com/kuber0007/kuber-portfolio`).
-2. Log in to [vercel.com](https://vercel.com) and click **Add New… → Project**.
-3. Import your GitHub repository.
-4. Confirm the build settings (Vercel auto-detects Vite):
-   - **Framework Preset:** `Vite`
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-5. Click **Deploy**. Every future push to `main` will automatically redeploy.
-
-### Option B: Via Vercel CLI
-```bash
-npm install -g vercel
-vercel login
-vercel --prod
-```
+</div>
